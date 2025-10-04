@@ -1,0 +1,45 @@
+# =========================
+# Unreal Engine 5 - .gitignore
+# =========================
+
+# IDE / compiladores
+.vs/
+.idea/
+*.sln
+*.sdf
+*.opensdf
+*.suo
+*.VC.db
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+*.vcxproj*
+
+# Carpetas generadas por UE (no subir)
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+Script/
+
+# Plugins: ignorar compilados
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+Plugins/*/DerivedDataCache/
+
+# Archivos de mapas generados
+*_BuiltData.uasset
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# =========================
+# Archivos que SÍ deben ir
+# =========================
+!Config/
+!Source/
+!Content/
+!*.uproject
+!*.uplugin
